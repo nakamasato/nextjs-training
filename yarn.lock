@@ -477,6 +477,13 @@
   dependencies:
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
+"@opentelemetry/core@3.1.2":
+  version "3.1.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/core/-/core-3.1.2.tgz#1fda9527dade060c04fd1dfdeb2f4fd8cb690570"
+  integrity sha512-Vbur9GXZq8dev/3urTac9519yJjQohCOyWBl1F2wF8oLvBmHo13QYL5VmBJUaU2GVyoGzYwv/tupCv/34s79OQ==
+  dependencies:
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
 "@opentelemetry/exporter-jaeger@^2.0.0":
   version "2.12.0"
   resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-jaeger/-/exporter-jaeger-2.12.0.tgz#d70ae5cfef4acd94cd7fcda44e98ab395403dd26"
@@ -1062,6 +1069,14 @@
   integrity sha512-+rSRoOdln6NhXTVcBdHSlZxJDNzwxadeweK2ltZO3tVtfp6aklABc06xclDk6ovRR+EiGgIcSbh/6NgjFhnb3A==
   dependencies:
     "@opentelemetry/core" "2.12.0"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/resources@^3.0.0":
+  version "3.1.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/resources/-/resources-3.1.2.tgz#95a6a6252f857187801d99d5ff22f87a43cf9163"
+  integrity sha512-/ac9vd4ociBgZmFSJp/p6E5FR3FAf2/q0wHpybVZnw7o6Xm4HVNh83HUxvq8LzDftqREtMO8bkyl3bou6Hayiw==
+  dependencies:
+    "@opentelemetry/core" "3.1.2"
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
 "@opentelemetry/sdk-logs@0.223.0":
